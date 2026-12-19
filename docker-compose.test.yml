@@ -49,7 +49,7 @@ services:
 
   # Redis for Testing (Optimized)
   redis-test:
-    image: redis:7-alpine@sha256:ee9e8748ace004102a267f7b8265dab2c618317df22507b89d16a8add7154273
+    image: redis:8-alpine@sha256:7c001f908c1ff6b7cb87fabf75dce17abea4de0f4a4a1e26d94a43a7c2a4ddb2
     container_name: quiz_redis_test
     ports:
       - "6380:6379"
